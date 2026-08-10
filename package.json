@@ -1,0 +1,25 @@
+{
+  "name": "devTinder",
+  "version": "1.0.0",
+  "description": "node.js , javascript",
+  "keywords": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "api",
+    "backend",
+    "devtinder"
+  ],
+  "license": "ISC",
+  "author": "Neha",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "update": "npm update"
+  },
+  "dependencies": {
+    "express.js": "^1.0.0"
+  }
+}
